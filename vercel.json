@@ -1,0 +1,28 @@
+{
+  "rewrites": [
+    {
+      "source": "/assets/icons.js",
+      "destination": "/icons.js"
+    },
+    {
+      "source": "/assets/chart.js",
+      "destination": "/chart.js"
+    },
+    {
+      "source": "/assets/1.ttf",
+      "destination": "/1.ttf"
+    },
+    {
+      "source": "/assets/3.ttf",
+      "destination": "/3.ttf"
+    },
+    {
+      "source": "/assets/4.ttf",
+      "destination": "/4.ttf"
+    },
+    {
+      "source": "/data/produk.json",
+      "destination": "/produk.json"
+    }
+  ]
+}
